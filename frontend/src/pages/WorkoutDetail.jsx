@@ -1,4 +1,3 @@
-// src/pages/WorkoutDetail.jsx
 import { useEffect, useState } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import api from '../services/api';
@@ -50,7 +49,7 @@ const WorkoutDetail = () => {
         <h2 className="text-3xl font-bold">{workout.title}</h2>
         <div className="space-x-4">
           <button
-            onClick={() => navigate(`/workouts/edit/${id}`)} // بعداً صفحه ویرایش رو می‌سازیم
+            onClick={() => navigate(`/workouts/edit/${id}`)} 
             className="bg-yellow-500 text-white px-4 py-2 rounded hover:bg-yellow-600"
           >
             ویرایش
